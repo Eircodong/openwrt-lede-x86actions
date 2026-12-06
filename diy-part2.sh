@@ -43,7 +43,7 @@ function git_sparse_clone() {
 # 添加插件
 git_sparse_clone openwrt-24.10 https://github.com/openwrt/packages utils/coremark
 git clone https://github.com/sirpdboy/luci-app-taskplan package/luci-app-taskplan
-git clone https://github.com/sirpdboy/luci-app-lucky.git package/lucky
+git clone --depth=1 -b main https://github.com/gdy666/luci-app-lucky package/lucky
 
 # istore
 git clone --depth=1 -b main https://github.com/linkease/nas-packages-luci package/nas-packages-luci
